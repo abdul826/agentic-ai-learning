@@ -31,7 +31,7 @@ app.use(express.json());
 // const checkPointer = new MemorySaver()
 
 // Level - 3 USe MOngo URL to save memory
-const client = new MongoClient('mongodb+srv://abdulrahman:abdulrahman@cluster0.y2he7.mongodb.net/Agentic_AI?retryWrites=true&w=majority');
+const client = new MongoClient('mongodb+srv://username:password@cluster0.y2he7.mongodb.net/Agentic_AI?retryWrites=true&w=majority');
 const checkPointer = new MongoDBSaver({client});
 /* 
 // In built Tool
